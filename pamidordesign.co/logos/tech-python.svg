@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 32" fill="none">
+  
+      <g transform="translate(2,3)">
+        <path d="M13 1c-5 0-4.7 2.2-4.7 2.2v2.3h4.8v.7H6.4S3 5.8 3 11s2.9 5 2.9 5h1.7v-2.4s-.1-2.9 2.9-2.9h4.9s2.8 0 2.8-2.7V3.7S18.7 1 13 1zm-2.7 1.6a.9.9 0 110 1.8.9.9 0 010-1.8z" fill="#3776AB"/>
+        <path d="M13.2 25c5 0 4.7-2.2 4.7-2.2v-2.3h-4.8v-.7h6.7s3.4.4 3.4-4.8-2.9-5-2.9-5h-1.7v2.4s.1 2.9-2.9 2.9h-4.9s-2.8 0-2.8 2.7v4.3S7.5 25 13.2 25zm2.7-1.6a.9.9 0 110-1.8.9.9 0 010 1.8z" fill="#FFD43B"/>
+      </g>
+  <text x="34" y="22" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.01em" fill="#111111">Python</text>
+</svg>
