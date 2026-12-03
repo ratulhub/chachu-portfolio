@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 32" fill="none">
+  
+      <g transform="translate(2,4)" fill="#0078D4">
+        <rect x="1" y="1" width="10.5" height="10.5"/>
+        <rect x="13.5" y="1" width="10.5" height="10.5"/>
+        <rect x="1" y="13.5" width="10.5" height="10.5"/>
+        <rect x="13.5" y="13.5" width="10.5" height="10.5"/>
+      </g>
+  <text x="34" y="22" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.01em" fill="#111111">Windows</text>
+</svg>
