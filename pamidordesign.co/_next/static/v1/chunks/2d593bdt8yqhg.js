@@ -351,9 +351,9 @@
                 className: "lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:justify-center",
                 children: (0, t.jsx)("div", {
                     ref: d,
-                    className: "[height:calc(60svh+var(--travel))] lg:h-auto",
+                    className: "h-auto",
                     children: (0, t.jsxs)("div", {
-                        className: "sticky top-0 flex min-h-[45svh] flex-col justify-center lg:static lg:block lg:min-h-0",
+                        className: "flex flex-col justify-center lg:static lg:block lg:min-h-0",
                         children: [(0, t.jsxs)("p", {
                             ref: l,
                             className: i,
