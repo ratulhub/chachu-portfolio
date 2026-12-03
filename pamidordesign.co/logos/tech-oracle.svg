@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 132 32" fill="none">
+  
+      <g transform="translate(2,7)">
+        <rect x="1" y="1" width="24" height="14" rx="7" stroke="#F80000" stroke-width="3.5" fill="none"/>
+      </g>
+  <text x="34" y="22" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.01em" fill="#111111">Oracle</text>
+</svg>
