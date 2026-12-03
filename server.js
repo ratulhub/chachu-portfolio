@@ -29,14 +29,6 @@ const MIME_TYPES = {
 // Map Next.js routes to their full RSC Flight payload files
 const RSC_ROUTES = {
   '/': 'index-70d1cf4ee1c3b8.html',
-  '/art-lab': 'art-lab-25c981c716cae.html',
-  '/shop': 'shop-5d047d8cb6fbc.html',
-  '/privacy': 'privacy-3a67129b8c06e.html',
-  '/terms': 'terms-5f494e7c83421.html',
-  '/work/figcoms': 'work/figcoms-f10a9f7a31af98.html',
-  '/work/imotion': 'work/imotion.html',
-  '/work/israel-police': 'work/israel-police.html',
-  '/work/rise': 'work/rise-284ea05753888.html',
 };
 
 function safeJoin(base, reqPath) {
@@ -177,5 +169,5 @@ const server = http.createServer((req, res) => {
 });
 
 server.listen(PORT, () => {
-  console.log(`Pamidor local server listening at http://localhost:${PORT}`);
+  console.log(`Portfolio local server listening at http://localhost:${PORT}`);
 });

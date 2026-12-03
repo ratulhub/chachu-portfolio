@@ -53,7 +53,7 @@
     var e = t.i(18566),
         i = t.i(71645),
         s = t.i(2595);
-    let n = "pamidor-scroll",
+    let n = "daud-scroll",
         r = () => location.pathname + location.search + location.hash;
 
     function o(t) {
@@ -131,7 +131,7 @@
                 if (!i) return;
                 let n = i.getAttribute("href") ?? "",
                     r = n.match(/^\/work\/([\w-]+)\/?$/),
-                    o = n.startsWith("mailto:") ? "email_click" : /^\/?#start-project$/.test(n) ? "contact_click" : r ? "project_click" : null;
+                    o = n.startsWith("mailto:") ? "email_click" : /^\/?#contact$/.test(n) ? "contact_click" : r ? "project_click" : null;
                 if (!o) return;
                 let l = i.closest("nav, footer, header, section[id]");
                 (0, s.f)(o, {

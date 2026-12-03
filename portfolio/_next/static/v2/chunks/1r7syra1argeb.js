@@ -108,7 +108,7 @@
     "use strict";
     let t = [16, 32, 48, 64, 96, 128, 256, 384, 640, 828, 1200, 1920, 2560, 3840],
         r = /\.(jpe?g|png|webp|avif)$/i,
-        n = /^\/(_img|art-lab\/opt|og|icons|videos)\//;
+        n = /^\/(_img|og|icons|videos)\//;
     e.s(["default", 0, function({
         src: e,
         width: i

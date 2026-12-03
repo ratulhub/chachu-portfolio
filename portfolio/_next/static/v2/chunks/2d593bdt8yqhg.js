@@ -128,7 +128,7 @@
             }), (0, t.jsx)("div", {
                 "aria-hidden": !0,
                 "data-menu-scrim": h ? "open" : "closed",
-                onClick: ev => { ev.preventDefault(); m(!1); let id = e.href.replace(/^\//, ""); setTimeout(() => { let el = document.querySelector(id); let ln = lenisMod.k(); if (ln && el) { ln.start(); ln.scrollTo(el, { duration: 1.1 }); } else if (el) { el.scrollIntoView({ behavior: "smooth" }); } }, 100); },
+                onClick: () => m(!1),
                 className: "fixed inset-0 z-20 bg-ink/25"
             }), (0, t.jsx)("div", {
                 className: "pointer-events-none fixed inset-0 z-30 overflow-hidden",
@@ -205,7 +205,7 @@
         let a = (0, r.useRef)(null),
             [s, l] = (0, r.useState)(!1),
             o = (0, r.useRef)(!1);
-        return (0, r.useEffect)(() => {
+        return e.video ? ((0, r.useEffect)(() => {
             let e = a.current;
             if (!e) return;
             let t = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -239,6 +239,13 @@
                 src: e.video,
                 type: "video/mp4"
             })
+        })) : (0, t.jsx)("img", {
+            src: e.src,
+            alt: e.alt,
+            width: i ? void 0 : e.width,
+            height: i ? void 0 : e.height,
+            decoding: "async",
+            className: `bg-canvas ${i?"h-full w-full object-cover":"h-auto w-full"} ${n}`
         })
     }])
 }, 66707, e => {
@@ -500,7 +507,7 @@
     "use strict";
     e.s(["Q", 0, {
         wordmark: {
-            src: "/images/wordmark-pamidor-studio.svg",
+            src: "/images/wordmark-daud.svg",
             width: 1371,
             height: 118,
             alt: "Md. Abu Daud Sardar"
@@ -521,7 +528,7 @@
         }],
         legal: [{
             label: "B.SC. CSE",
-            href: "#art-lab"
+            href: "#education"
         }, {
             label: "CCNA",
             href: "#skillset"
@@ -535,58 +542,22 @@
                 href: "/#top"
             }, {
                 label: "About",
-                href: "/#studio"
+                href: "/#about"
             }, {
                 label: "Experience",
-                href: "/#projects"
+                href: "/#experience"
             }, {
                 label: "Education",
-                href: "/#art-lab"
+                href: "/#education"
             }, {
                 label: "Skillset",
                 href: "/#skillset"
             }, {
                 label: "Contact",
-                href: "/#start-project"
+                href: "/#contact"
             }]
         }
-    }, "M", 0, [{
-        src: "/images/hero-portrait-2.jpg",
-        width: 878,
-        height: 1098
-    }, {
-        src: "/images/hero-portrait-2.jpg",
-        width: 878,
-        height: 1288
-    }, {
-        src: "/images/hero-portrait-2.jpg",
-        width: 878,
-        height: 878
-    }, {
-        src: "/images/hero-portrait-2.jpg",
-        width: 878,
-        height: 878
-    }, {
-        src: "/images/hero-portrait-2.jpg",
-        width: 879,
-        height: 1241
-    }, {
-        src: "/images/hero-portrait-2.jpg",
-        width: 878,
-        height: 1098
-    }, {
-        src: "/images/hero-portrait-2.jpg",
-        width: 878,
-        height: 878
-    }, {
-        src: "/images/hero-portrait-2.jpg",
-        width: 878,
-        height: 1240
-    }, {
-        src: "/images/hero-portrait-2.jpg",
-        width: 878,
-        height: 1240
-    }], "j", 0, {
+    }, "M", 0, [], "j", 0, {
         eyebrow: "(LEAVE YOUR DETAILS)",
         reply: "(01738-030167)",
         title: "GET IN TOUCH",
@@ -635,14 +606,14 @@
         wordmark: {
             mark: "DAUD",
             suffix: "",
-            src: "/images/wordmark-pamidor-studio-ink.svg",
+            src: "/images/wordmark-daud-ink.svg",
             width: 390,
             height: 118
         },
         status: "14+ Yrs ICT",
         cta: {
             label: "Get In Touch",
-            href: "#start-project"
+            href: "#contact"
         }
     }, "w", 0, {
         heading: "Work Experience",
@@ -652,48 +623,18 @@
     }, "n", 0, [{
         n: "01",
         title: "Cisco Networking",
-        blurb: "Interface Config, NAT, Static Route, RIP, EIGRP, OSPF, VLAN, VTP, Port Security, Trunk & Access.",
-        preview: {
-            src: "/images/project-imotion.png",
-            width: 1968,
-            height: 1161,
-            alt: "Cisco Switch & Routing Infrastructure"
-        }
+        blurb: "Interface Config, NAT, Static Route, RIP, EIGRP, OSPF, VLAN, VTP, Port Security, Trunk & Access."
     }, {
         n: "02",
         title: "MikroTik Routing",
-        blurb: "NAT, Bandwidth Management, DHCP Management, Firewall, Layer 3 VPN, PPTP & Troubleshooting.",
-        preview: {
-            src: "/images/project-rise.png",
-            width: 1990,
-            height: 1174,
-            alt: "MikroTik Router Configuration & Firewall"
-        }
+        blurb: "NAT, Bandwidth Management, DHCP Management, Firewall, Layer 3 VPN, PPTP & Troubleshooting."
     }, {
         n: "03",
         title: "Operating Systems",
-        blurb: "Windows XP, Vista, 7, 8.1, Windows Server 2003–2008 & Linux deployment and administration.",
-        preview: {
-            src: "/images/project-figcoms.png",
-            width: 1967,
-            height: 1211,
-            alt: "Enterprise Server & OS Administration"
-        }
+        blurb: "Windows XP, Vista, 7, 8.1, Windows Server 2003–2008 & Linux deployment and administration."
     }, {
         n: "04",
         title: "Infrastructure & Security",
-        blurb: "LAN/WAN, Subnetting, NVR/DVR Surveillance, ERP Implementation, Hardware Diagnostics & Remote Support.",
-        preview: {
-            src: "/projects/israel-police/border-police/cover.jpg",
-            width: 1024,
-            height: 704,
-            alt: "LAN/WAN, NVR/DVR & ERP Operations",
-            crop: {
-                x: .17,
-                y: .05,
-                width: .669,
-                height: .85
-            }
-        }
+        blurb: "LAN/WAN, Subnetting, NVR/DVR Surveillance, ERP Implementation, Hardware Diagnostics & Remote Support."
     }]])
 }]);
