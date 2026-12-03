@@ -6,56 +6,14 @@
 }, 5820, e => {
     "use strict";
     var t = e.i(43476),
-        a = e.i(71645),
         i = e.i(90445);
     e.s(["default", 0, function({
-        travel: e = 1,
-        fit: s = .94,
         className: o = "",
         children: r
     }) {
-        let n = (0, a.useRef)(null),
-            l = (0, a.useRef)(null);
-        return (0, a.useEffect)(() => {
-            let t = n.current,
-                a = l.current;
-            if (!t || !a) return;
-            let i = window.matchMedia("(max-width: 1023px)"),
-                o = window.matchMedia("(prefers-reduced-motion: reduce)"),
-                r = !1,
-                d = 0,
-                c = !1,
-                h = () => {
-                    t.style.height = "", a.style.position = "", a.style.top = "", a.style.height = "", a.style.overflow = "", t.style.removeProperty("--pin"), delete t.dataset.pinned
-                },
-                p = () => {
-                    let n = a.firstElementChild;
-                    if (n) {
-                        if (!i.matches || o.matches) {
-                            h(), r = !1;
-                            return
-                        }(t.dataset.pinned = "true", t.style.height = "", a.style.position = "", a.style.height = "", r = n.scrollHeight <= window.innerHeight * s) ? (t.style.height = `calc(${(1+e)*100}dvh)`, a.style.position = "sticky", a.style.top = "0px", a.style.height = "100dvh", a.style.overflow = "hidden", m()) : h()
-                    }
-                },
-                m = () => {
-                    if (c = !1, !r) return;
-                    let e = t.offsetHeight - window.innerHeight,
-                        a = e > 0 ? Math.min(1, Math.max(0, -t.getBoundingClientRect().top / e)) : 0;
-                    t.style.setProperty("--pin", a.toFixed(4)), t.dataset.pinProgress = a < .001 ? "start" : a > .999 ? "end" : "mid"
-                },
-                g = () => {
-                    c || (c = !0, d = requestAnimationFrame(m))
-                };
-            return p(), window.addEventListener("scroll", g, {
-                passive: !0
-            }), window.addEventListener("resize", p), i.addEventListener("change", p), o.addEventListener("change", p), () => {
-                cancelAnimationFrame(d), window.removeEventListener("scroll", g), window.removeEventListener("resize", p), i.removeEventListener("change", p), o.removeEventListener("change", p), h()
-            }
-        }, [e, s]), (0, t.jsxs)("div", {
-            ref: n,
+        return (0, t.jsxs)("div", {
             className: `relative ${o}`,
             children: [(0, t.jsx)(i.f, {}), (0, t.jsx)("div", {
-                ref: l,
                 className: "flex flex-col justify-center",
                 children: r
             })]
