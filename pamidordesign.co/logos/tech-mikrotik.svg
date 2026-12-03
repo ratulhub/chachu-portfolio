@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 32" fill="none">
+  
+      <g transform="translate(2,3)">
+        <rect x="1" y="4" width="24" height="18" rx="3" fill="#293239"/>
+        <circle cx="7" cy="13" r="2.2" fill="#FF2D16"/>
+        <circle cx="13" cy="13" r="2.2" fill="#fff"/>
+        <circle cx="19" cy="13" r="2.2" fill="#fff"/>
+      </g>
+  <text x="34" y="22" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.01em" fill="#111111">MikroTik</text>
+</svg>
