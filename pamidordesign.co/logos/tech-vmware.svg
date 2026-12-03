@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 32" fill="none">
+  
+      <g transform="translate(2,4)">
+        <rect x="1" y="5" width="14" height="14" rx="3" stroke="#007099" stroke-width="3" fill="none"/>
+        <rect x="10" y="1" width="14" height="14" rx="3" stroke="#F38B00" stroke-width="3" fill="none"/>
+      </g>
+  <text x="34" y="22" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.01em" fill="#111111">VMware</text>
+</svg>
