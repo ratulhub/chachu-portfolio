@@ -16,6 +16,10 @@
     {
       "source": "/images/hero-portrait-2.jpg",
       "destination": "/_img/images/hero-portrait-2-828.webp"
+    },
+    {
+      "source": "/_next/static/immutable/:path*",
+      "destination": "/_next/static/v1/:path*"
     }
   ],
   "headers": [
