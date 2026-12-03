@@ -304,7 +304,7 @@
                 c = -1,
                 h = -1,
                 m = () => {
-                    0 !== c && (r.style.transform = "", r.style.removeProperty("--grow-r"), c = 0)
+                    0 !== c && (r.style.transform = "", r.style.width = "", r.style.position = "", r.style.top = "", r.style.left = "", i.style.height = "", r.style.removeProperty("--grow-r"), c = 0)
                 },
                 u = () => {
                     let s;
@@ -325,13 +325,13 @@
                         b = getComputedStyle(n),
                         y = x.left + parseFloat(b.paddingLeft),
                         j = x.width - parseFloat(b.paddingLeft) - parseFloat(b.paddingRight),
-                        E = w.height / w.width,
+                        E = r.offsetWidth > 0 ? r.offsetHeight / r.offsetWidth : w.height / w.width,
                         k = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--px")) || 1,
                         N = Math.min(j, (v.height - 96 * k) / E),
                         A = y + (j - N) / 2 - w.left,
                         M = (v.height - N * E) / 2 - (w.top - v.top),
                         L = 1 + (N / w.width - 1) * g;
-                    r.style.transform = `translate3d(${A*g}px, ${M*g}px, 0) scale(${L})`, r.style.setProperty("--grow-r", `${2/L}px`), c = g
+                    i.style.height = `${w.width*E}px`, r.style.position = "absolute", r.style.top = "0", r.style.left = "0", r.style.width = `${w.width*L}px`, r.style.transform = `translate3d(${A*g}px, ${M*g}px, 0)`, r.style.setProperty("--grow-r", "2px"), c = g
                 },
                 p = () => {
                     d || (d = !0, l = requestAnimationFrame(u))
@@ -339,7 +339,7 @@
             return u(), window.addEventListener("scroll", p, {
                 passive: !0
             }), window.addEventListener("resize", p), a.addEventListener("change", p), () => {
-                cancelAnimationFrame(l), window.removeEventListener("scroll", p), window.removeEventListener("resize", p), a.removeEventListener("change", p), r.style.transform = "", r.style.removeProperty("--grow-r")
+                cancelAnimationFrame(l), window.removeEventListener("scroll", p), window.removeEventListener("resize", p), a.removeEventListener("change", p), r.style.transform = "", r.style.width = "", r.style.position = "", r.style.top = "", r.style.left = "", i.style.height = "", r.style.removeProperty("--grow-r")
             }
         }, [s]), (0, t.jsx)("div", {
             ref: o,
