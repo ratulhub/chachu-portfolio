@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 32" fill="none">
+  
+      <g transform="translate(2,3)">
+        <path d="M5 4v10a8 8 0 0016 0V4h-4v10a4 4 0 01-8 0V4H5z" fill="#0559C9"/>
+        <circle cx="7" cy="4" r="2" fill="#0559C9"/><circle cx="19" cy="4" r="2" fill="#0559C9"/>
+      </g>
+  <text x="34" y="22" font-family="system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="0.01em" fill="#111111">Ubiquiti</text>
+</svg>
