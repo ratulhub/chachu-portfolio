@@ -2,7 +2,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = path.join(__dirname, 'pamidordesign.co');
+const ROOT = path.join(__dirname, 'portfolio');
 const PORT = process.env.PORT ? Number(process.env.PORT) : 3000;
 
 const MIME_TYPES = {

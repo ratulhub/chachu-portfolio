@@ -12,4 +12,4 @@ Then open [http://localhost:3000](http://localhost:3000).
 
 ## Deploy on Vercel
 
-This repository is pre-configured with `vercel.json` (`outputDirectory: "pamidordesign.co"` + image rewrites) and `api/lead.js`. Import `ratulhub/chachu-portfolio` in Vercel and deploy with default settings.
+This repository is pre-configured with `vercel.json` (`outputDirectory: "portfolio"` + image rewrites) and `api/lead.js`. Import `ratulhub/chachu-portfolio` in Vercel and deploy with default settings.
