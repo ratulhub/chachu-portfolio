@@ -1,0 +1,9 @@
+{
+  "name": "chachu-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio website for Md. Abu Daud Sardar — Assistant Manager, ICT",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
