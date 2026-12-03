@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "framework": null,
+  "buildCommand": "",
+  "outputDirectory": "pamidordesign.co",
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/_img/images/hero-portrait-2-(384|640|1920|2560|3840).webp",
+      "destination": "/_img/images/hero-portrait-2-1200.webp"
+    },
+    {
+      "source": "/_img/images/hero-full-(\\d+).webp",
+      "destination": "/_img/images/hero-portrait-2-1200.webp"
+    },
+    {
+      "source": "/images/hero-portrait-2.jpg",
+      "destination": "/_img/images/hero-portrait-2-828.webp"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/_next/static/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
+}
